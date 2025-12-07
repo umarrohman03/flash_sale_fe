@@ -1,0 +1,40 @@
+.product-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.product-list-page__header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.product-list-page__header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.product-list-page__loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.product-list-page__error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  color: #ef4444;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .product-list-page__header h1 {
+    font-size: 28px;
+  }
+}
+

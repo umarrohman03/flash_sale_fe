@@ -1,0 +1,11 @@
+.search-bar {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.search-bar__input {
+  flex: 1;
+}
+

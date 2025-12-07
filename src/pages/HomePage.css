@@ -1,0 +1,71 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.home-page__hero {
+  text-align: center;
+  padding: 48px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+.home-page__title {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(135deg, #646cff 0%, #747bff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.home-page__subtitle {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+.home-page__products {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.home-page__section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-page__section-header h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: light) {
+  .home-page__subtitle {
+    color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page__title {
+    font-size: 36px;
+  }
+
+  .home-page__subtitle {
+    font-size: 18px;
+  }
+
+  .home-page__section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
